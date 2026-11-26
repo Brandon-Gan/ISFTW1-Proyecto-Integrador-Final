@@ -92,4 +92,4 @@ Algunas funciones administrativas y académicas tienen un alcance limitado y pue
 
 El código fuente del proyecto también se encuentra disponible en un repositorio de GitHub.
 
-Enlace del repositorio: [AGREGAR AQUÍ EL ENLACE DE GITHUB]
+Enlace del repositorio: https://github.com/Brandon-Gan/ISFTW1-Proyecto-Integrador-Final.git
